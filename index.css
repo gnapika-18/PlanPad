@@ -1,0 +1,139 @@
+.main-container{
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+    padding: 20px;
+}
+.container{
+     background-color: bisque;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     padding: 50px;
+     border: 0;
+     border-radius: 10px;
+}
+.head{
+    text-align: center;
+    color:rgb(208, 48, 117);
+    font-family:Roboto;
+}
+.inner-container{
+    background-color:rgb(231, 237, 224);
+    margin: 20px;
+    padding: 30px;
+    border: 0;
+    border-radius: 10px;
+}
+.task{
+  display:flex;
+  justify-content: space-between;
+  align-items:center;
+  margin:10px 0;
+}
+
+.add-form{
+  margin:15px 0;
+}
+body{
+    font-family: "Roboto";
+}
+input{
+    outline: none;
+}
+.btn1{
+    background-color: blueviolet;
+    border: 0;
+    border-radius: 10px;
+    color: aliceblue;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.btn2{
+     background-color: rgb(50, 177, 219);
+    border: 0;
+    border-radius: 10px;
+    color: white;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.btn3{
+     background-color: green;
+    border: 0;
+    border-radius: 10px;
+    color: aliceblue;
+    padding-left: 10px;
+    padding-right: 10px;
+    
+}
+.btn4{
+     background-color: orange;
+    border: 0;
+    border-radius: 10px;
+    color: aliceblue;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.btn{
+    display: flex;
+    gap: 20px;
+}
+.hr{
+    border: none;          
+    height: 2px;           
+    background-color:#b67a31;
+}
+h3{
+    color: rgb(226, 95, 43);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+p{
+    color: rgb(116, 162, 17);
+    font-style: normal;
+    font-family:  sans-serif;
+}
+input{
+    border: 0;
+    border-radius: 10px;
+    padding: 10px;
+    outline: none;
+}
+input:hover {
+  border: 2px solid lightblue;
+}
+select{
+    border: 0;
+    border-radius: 10px;
+    padding: 10px;
+    outline: none;
+}
+select:hover{
+    border: 2px solid lightblue;
+}
+button{
+    border: 0;
+    border-radius: 10px;
+    padding: 10px;
+    outline: none;
+    background-color: rgb(6, 96, 126);
+    color: aliceblue;
+}
+.task[data-category="Work"] button{
+  background-color: #2196f3;
+}
+
+.task[data-category="Personal"] button{
+  background-color:green ;
+}
+
+.task[data-category="Shopping"] button{
+  background-color: #ff9800;
+}
+.task{
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+}

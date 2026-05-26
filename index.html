@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+    <div class="main-container">
+        <div class="container">
+            <div class="head">
+            <h1>My Tasks</h1>
+            </div>
+            <div class="inner-container">
+            <h3>TASKs</h3>
+            <p>Filtered by category</p>
+            <hr class="hr"/>
+            <div class="btn">
+                <button id="allBtn" class="btn1">All</button>
+                <button id="workBtn" class="btn2">Work</button>
+                <button id="personalBtn" class="btn3">Personal</button>
+                <button id="shoppingBtn" class="btn4">Shopping</button>
+            </div>
+             <form id="taskContainer">
+            <div>
+                <div class="add-form">
+                <input type="text" id="taskInput" placeholder="Enter new task" />
+                <select id="categorySelect">
+                <option value="Work">Work</option>
+                <option value="Personal">Personal</option>
+                <option value="Shopping">Shopping</option>
+                </select>
+                <button id="addBtn">Add</button>
+            </div>
+            </div>
+            </form>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
